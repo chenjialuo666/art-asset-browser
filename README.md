@@ -4,19 +4,19 @@ Unity 编辑器本地资源浏览工具。本仓库提供发行文件和下载�
 
 ## 下载
 
-### [点击下载 Windows 安装包（V0.8.5，约 59 MB）](https://github.com/chenjialuo666/art-asset-browser/releases/download/v0.8.5/ArtAssetBrowser-0.8.5-installer.zip)
+### [点击下载 Windows 安装包（V0.9.14，约 60 MB）](https://github.com/chenjialuo666/art-asset-browser/releases/download/v0.9.14/ArtAssetBrowser-0.9.14-installer.zip)
 
 **首次使用：下载上面这一个 ZIP 即可。** 完整解压后运行 `ArtAssetBrowserInstaller.exe`，选择 Unity 项目。不要单独复制 EXE，随包文件需要保留。
 
 **已经安装：打开美术资源管理器，点击“检查更新 → 下载并更新”，按界面提示操作。** 如果旧版提示维护组件未就绪或在线更新失败，请下载上面的完整安装包，选择原项目更新，不需要先卸载。
 
-旧版首次过渡可能需要保存工作并关闭 Unity；支持在线维护的版本在满足条件时可以保持 Unity 开启。安装和卸载是否需要关闭 Unity，以界面提示为准。不要手动覆盖程序文件。
+升级前请先保存工作。旧版如果提示自动恢复，请等待恢复结束，关闭目标项目的 Unity 编辑器，再用完整安装包更新。安装和卸载是否需要关闭 Unity，以界面提示为准。不要手动覆盖程序文件。
 
 更新包、维护组件包、`update.json` 和 GitHub 自动生成的“Source code”压缩包，都不是普通用户需要单独下载的文件。
 
 ## 安装和使用
 
-V0.8.5 新增场景美术工作台、项目检查预设、检查结果对比、重复贴图排查、场景模型清单和贴图通道预览，并包含配套组与扩展模型预览。真实关卡完整工作流尚待验收，建议先在测试项目使用。
+[V0.9.14 更新说明](https://github.com/chenjialuo666/art-asset-browser/releases/tag/v0.9.14) · 新增跨搜索暂存、返回之前的浏览位置和导出预检，优化大目录浏览与缩略图缓存。完整安装包包含维护组件 0.2.34。建议先在测试项目验证自己的工作流程。
 
 1. 下载上方安装包并完整解压，运行 `ArtAssetBrowserInstaller.exe`。
 2. 选择需要使用工具的 Unity 项目，默认安装到 `Assets/Editor/com.artasset.browser`。
@@ -37,4 +37,4 @@ V0.8.5 新增场景美术工作台、项目检查预设、检查结果对比、�
 
 [查看更新记录和历史版本](https://github.com/chenjialuo666/art-asset-browser/releases) · [提交问题](https://github.com/chenjialuo666/art-asset-browser/issues)
 
-已验证环境：Windows x64、Unity 2022.3.62f2c1；其他版本请先在测试项目中确认兼容性。反馈时请提供工具版本、Unity 版本和错误信息，不要上传凭据或未经授权的项目资源。
+本版面向 Windows x64 和 Unity 2022.3.62，已在 2022.3.62f2c1 验证。反馈时请提供工具版本、Unity 版本和错误信息，不要上传凭据或未经授权的项目资源。
