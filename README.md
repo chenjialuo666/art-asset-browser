@@ -4,7 +4,7 @@ Unity 编辑器本地资源浏览工具。本仓库提供发行文件和下载�
 
 ## 下载
 
-### [点击下载 Windows 安装包（V0.9.14，约 60 MB）](https://github.com/chenjialuo666/art-asset-browser/releases/download/v0.9.14/ArtAssetBrowser-0.9.14-installer.zip)
+### [点击下载 Windows 安装包（V0.9.16，约 60 MB）](https://github.com/chenjialuo666/art-asset-browser/releases/download/v0.9.16/ArtAssetBrowser-0.9.16-installer.zip)
 
 **首次使用：下载上面这一个 ZIP 即可。** 完整解压后运行 `ArtAssetBrowserInstaller.exe`，选择 Unity 项目。不要单独复制 EXE，随包文件需要保留。
 
@@ -16,7 +16,7 @@ Unity 编辑器本地资源浏览工具。本仓库提供发行文件和下载�
 
 ## 安装和使用
 
-[V0.9.14 更新说明](https://github.com/chenjialuo666/art-asset-browser/releases/tag/v0.9.14) · 新增跨搜索暂存、返回之前的浏览位置和导出预检，优化大目录浏览与缩略图缓存。完整安装包包含维护组件 0.2.35，支持大包并行下载与本次下载内的断线续传。建议先在测试项目验证自己的工作流程。
+[V0.9.16 更新说明](https://github.com/chenjialuo666/art-asset-browser/releases/tag/v0.9.16) · 在“全部配套组”或“加入配套组”中清空筛选，按住组名左侧的三条横线上下拖动，松开即可保存同级顺序。点击筛选栏的“一键折叠”收起所有层级。大组归属可通过“整理大组”调整。完整安装包内含维护组件 0.2.35。
 
 1. 下载上方安装包并完整解压，运行 `ArtAssetBrowserInstaller.exe`。
 2. 选择需要使用工具的 Unity 项目，默认安装到 `Assets/Editor/com.artasset.browser`。
